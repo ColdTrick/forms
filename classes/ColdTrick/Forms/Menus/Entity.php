@@ -37,7 +37,6 @@ class Entity {
 				'icon' => 'download',
 				'text' => elgg_echo('export'),
 				'href' => elgg_generate_action_url('forms/definition/export', ['guid' => $entity->guid]),
-				'is_action' => true,
 			]);
 		}
 		
