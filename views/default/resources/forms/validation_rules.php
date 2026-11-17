@@ -4,9 +4,12 @@ elgg_push_collection_breadcrumbs('object', \Form::SUBTYPE);
 
 elgg_register_menu_item('title', [
 	'name' => 'add',
-	'text' => elgg_echo('add'),
 	'icon' => 'plus',
-	'href' => 'ajax/form/forms/validation_rules/edit',
+	'text' => elgg_echo('add'),
+	'href' => elgg_generate_url('ajax', [
+		'type' => 'form',
+		'segments' => 'forms/validation_rules/edit',
+	]),
 	'link_class' => [
 		'elgg-button',
 		'elgg-button-action',
